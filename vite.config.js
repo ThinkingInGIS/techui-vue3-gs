@@ -3,7 +3,26 @@ import vue from '@vitejs/plugin-vue'
 import path from "path"
 export default defineConfig({
   server: {
-    host: '127.0.0.1'
+    host: '127.0.0.1',
+    headers: {
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS',
+      'Access-Control-Allow-Headers': 'Content-Type, Authorization, Content-Length, X-Requested-With'
+    },
+    // proxy: {
+    //   '/': {
+    //     target: 'http://127.0.0.1:5173',
+    //     changeOrigin: true
+    //   }
+    // }
+  },
+  configureServer(server) {
+    server.middlewares.use((req, res, next) => {
+      if (req.url.endsWith('.wasm')) {
+        res.setHeader('Content-Type', 'application/wasm');
+      }
+      next();
+    });
   },
   resolve: {
     alias:{

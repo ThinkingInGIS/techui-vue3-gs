@@ -26,6 +26,7 @@ export const http = (method, url, params = {},loading) => {
             //     // showMessage(res.data.errorMessage, "error")
             // }else{
             // }
+            console.log(res.data);
             resolve(res.data);
         }else{
             console.error('axiosThen',res)

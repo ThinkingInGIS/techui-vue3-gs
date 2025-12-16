@@ -9,12 +9,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@sparkjsdev/spark": "^0.1.10",
     "axios": "^1.4.0",
     "ayin-color": "^1.0.9",
     "ayin-lessmixins": "^1.0.7",
+    "babylonjs": "^8.31.0",
+    "babylonjs-loaders": "^8.31.0",
     "echarts": "^5.4.2",
     "element-plus": "^2.3.3",
+    "gsplat": "^1.2.9",
     "techui-vue3-lite": "^3.0.7",
+    "three": "^0.180.0",
     "vue": "^3.2.47",
     "vue-router": "^4.1.6",
     "vuex": "^4.1.0"

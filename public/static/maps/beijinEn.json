@@ -4,7 +4,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110101,
-            "name": "Dongcheng",
+            "name": "东城",
             "center": [116.418757, 39.917544],
             "centroid": [116.416722, 39.912941],
             "childrenNum": 0,
@@ -80,7 +80,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110102,
-            "name": "Xicheng",
+            "name": "西城",
             "center": [116.366794, 39.915309],
             "centroid": [116.365622, 39.912179],
             "childrenNum": 0,
@@ -147,7 +147,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110105,
-            "name": "Chaoyang",
+            "name": "朝阳",
             "center": [116.486409, 39.921489],
             "centroid": [116.513687, 39.951064],
             "childrenNum": 0,
@@ -372,7 +372,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110106,
-            "name": "Fengtai",
+            "name": "丰台",
             "center": [116.286968, 39.863642],
             "centroid": [116.250285, 39.835682],
             "childrenNum": 0,
@@ -584,7 +584,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110107,
-            "name": "Shijingshan",
+            "name": "石景山",
             "center": [116.195445, 39.914601],
             "centroid": [116.176229, 39.933205],
             "childrenNum": 0,
@@ -675,7 +675,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110108,
-            "name": "Haidian",
+            "name": "海淀",
             "center": [116.310316, 39.956074],
             "centroid": [116.233209, 40.026987],
             "childrenNum": 0,
@@ -867,7 +867,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110109,
-            "name": "Mentougou",
+            "name": "门头沟",
             "center": [116.105381, 39.937183],
             "centroid": [115.791698, 39.994115],
             "childrenNum": 0,
@@ -1180,7 +1180,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110111,
-            "name": "Fangshan",
+            "name": "房山",
             "center": [116.139157, 39.735535],
             "centroid": [115.853935, 39.719211],
             "childrenNum": 0,
@@ -1589,7 +1589,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110112,
-            "name": "Tongzhou",
+            "name": "通州",
             "center": [116.658603, 39.902486],
             "centroid": [116.733003, 39.803506],
             "childrenNum": 0,
@@ -1917,7 +1917,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110113,
-            "name": "Shunyi",
+            "name": "顺义",
             "center": [116.653525, 40.128936],
             "centroid": [116.726467, 40.152366],
             "childrenNum": 0,
@@ -2226,7 +2226,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110114,
-            "name": "Changping",
+            "name": "昌平",
             "center": [116.235906, 40.218085],
             "centroid": [116.210616, 40.215484],
             "childrenNum": 0,
@@ -2576,7 +2576,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110115,
-            "name": "Daxing",
+            "name": "大兴",
             "center": [116.338033, 39.728908],
             "centroid": [116.418968, 39.647838],
             "childrenNum": 0,
@@ -2944,7 +2944,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110116,
-            "name": "Huairou",
+            "name": "怀柔",
             "center": [116.637122, 40.324272],
             "centroid": [116.586079, 40.63069],
             "childrenNum": 0,
@@ -3494,7 +3494,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110117,
-            "name": "Pinggu",
+            "name": "平谷",
             "center": [117.112335, 40.144783],
             "centroid": [117.145392, 40.208997],
             "childrenNum": 0,
@@ -3763,7 +3763,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110118,
-            "name": "Miyun",
+            "name": "密云",
             "center": [116.843352, 40.377362],
             "centroid": [116.995042, 40.526881],
             "childrenNum": 0,
@@ -4212,7 +4212,7 @@
         "type": "Feature",
         "properties": {
             "adcode": 110119,
-            "name": "Yanqing",
+            "name": "延庆",
             "center": [115.985006, 40.465325],
             "centroid": [116.164004, 40.540013],
             "childrenNum": 0,

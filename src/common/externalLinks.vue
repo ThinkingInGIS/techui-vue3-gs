@@ -22,7 +22,7 @@ const goToLink=(item)=>{
 const changLang=(item)=>{
   store.state.lang=item.value
   if(item.value=='cn'){
-    router.push("/dashboardA-cn");
+    router.push("/dashboard");
   }else if(item.value=='hk'){
     router.push("/dashboardA-hk");
   }else if(item.value=='en'){
