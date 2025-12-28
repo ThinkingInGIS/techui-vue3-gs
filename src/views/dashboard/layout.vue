@@ -66,7 +66,8 @@ const {systemTitleConfig,panelTitleConfig,dialogConfig,areas}=toRefs(state)
 
 
 const chartCounter=computed(()=>{
-  return this.$vuex.state.adaptiveConfig.chartCounter;
+  const store = useStore();
+  return store.state.adaptiveConfig?.chartCounter || 0;
 })
 const getConfig=(item)=>{
   const {id}=item

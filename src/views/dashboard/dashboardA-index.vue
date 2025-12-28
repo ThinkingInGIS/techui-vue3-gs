@@ -1,4 +1,5 @@
 <script setup>
+import { reactive } from "vue"
 import layout from "./layout.vue"
 const state = reactive({
   APConfig:{
@@ -6,7 +7,7 @@ const state = reactive({
     // backgroundName:"A1",
     height:930,
     userSelect:true,
-    chartCount:9
+    chartCount:5
   }
 })
 </script>
